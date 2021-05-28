@@ -1,1 +1,0 @@
-[Next Page](https://github.com/Pneha1234/Python_course/wiki/Installing-Python3)
