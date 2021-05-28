@@ -5,7 +5,7 @@ Prerequisite:
 * Download Pycharm Community Edition
 
 What we will cover:
-* [Why Python?](Why Python?)
+* [Why Python?](https://github.com/Pneha1234/Python_course/wiki/Why-Python)
 * Installing Python
 * Installing Pycharm
 * Interacting With Python
