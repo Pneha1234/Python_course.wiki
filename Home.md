@@ -7,7 +7,7 @@ Prerequisite:
 What we will cover:
 * [Why Python?](https://github.com/Pneha1234/Python_course/wiki/Why-Python)
 * [Installing Python](https://github.com/Pneha1234/Python_course/wiki/Installing-Python3)
-* Installing Pycharm
+* [Installing Pycharm](https://github.com/Pneha1234/Python_course/wiki/Installing-Pycharm)
 * Interacting With Python
 * some pro tips to learn python 
 
