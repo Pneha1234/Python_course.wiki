@@ -35,7 +35,7 @@ Extra Resources
 > [The Story of Python, by Its Creator](https://www.youtube.com/watch?v=J0Aq44Pze-w)<br />
 
 
-                                                                                                                                           [Next Page]()
+                                                                          [Next Page](https://github.com/Pneha1234/Python_course/wiki/Installing-Python3)
 
 
 
