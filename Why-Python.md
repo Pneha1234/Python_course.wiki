@@ -1,7 +1,7 @@
 ## What we will cover:
 * History of Python
 * Why choose Python?
-* Conclusion
+* Extra Resources
 
 
 History of Python
@@ -14,4 +14,31 @@ Why choose Python?
 ***
 > * **Python is Popular**
 >     * The 2020 Stack Overflow Developer Survey ranked Python as the 4th most popular and the number one most wanted technology of the year. 
+
+> * **Python is Interpreted**
+>     * An interpreted language is a programming language which are generally interpreted, without compiling a program into machine instructions.
+>     *  It is one where the instructions are not directly executed by the target machine, but instead read and executed by some other program. 
+
+> * **Python is Free**
+>     * The Python interpreter is developed under an OSI-approved open-source license, making it free to install, use.
+
+> * **Python is Portable**
+>     * Python code is interpreted and not compiled into native machine instructions, code written for one platform will work on any other platform that has the Python interpreter installed.
+
+> * **Python is Simple**
+>     * Python code has a simple and clean structure that is easy to learn and easy to read. 
+
+Extra Resources
+***
+[Complied vs Interpreted langugaes](https://www.geeksforgeeks.org/difference-between-compiled-and-interpreted-language/)
+[Top 10 Reasons to Learn Python](https://www.youtube.com/watch?v=xxeBb7OyKXY)
+[The Story of Python, by Its Creator](https://www.youtube.com/watch?v=J0Aq44Pze-w)
+
+
+
+
+ 
+ 
+
+
 
