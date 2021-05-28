@@ -30,9 +30,9 @@ Why choose Python?
 
 Extra Resources
 ***
-[Complied vs Interpreted langugaes](https://www.geeksforgeeks.org/difference-between-compiled-and-interpreted-language/)
-[Top 10 Reasons to Learn Python](https://www.youtube.com/watch?v=xxeBb7OyKXY)
-[The Story of Python, by Its Creator](https://www.youtube.com/watch?v=J0Aq44Pze-w)
+> [Complied vs Interpreted langugaes](https://www.geeksforgeeks.org/difference-between-compiled-and-interpreted-language/)<br />
+> [Top 10 Reasons to Learn Python](https://www.youtube.com/watch?v=xxeBb7OyKXY)<br />
+> [The Story of Python, by Its Creator](https://www.youtube.com/watch?v=J0Aq44Pze-w)<br />
 
 
 
