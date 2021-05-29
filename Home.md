@@ -9,7 +9,7 @@ What we will cover:
 * [Installing Python](https://github.com/Pneha1234/Python_course/wiki/Installing-Python3)
 * [Installing Pycharm](https://github.com/Pneha1234/Python_course/wiki/Installing-Pycharm)
 * [Interacting With Python](https://github.com/Pneha1234/Python_course/wiki/Interacting-With-Python)
-* [Some pro tips to learn python]() 
+* [Some pro tips to learn python](https://github.com/Pneha1234/Python_course/wiki/Some-Pro-Tips-To-Learn-Python) 
 
 
 
