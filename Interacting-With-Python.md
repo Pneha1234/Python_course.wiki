@@ -33,5 +33,10 @@ Using the Python Interpreter Interactively
 **Exiting the Interpreter** <br />
 > Type `exit()` and press Enter
 
+Extra Resources
+***
+> [Interacting with python](https://docs.python.org/3/tutorial/interpreter.html#interactive-mode)
+
+
 
 
