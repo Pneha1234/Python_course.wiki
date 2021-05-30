@@ -37,6 +37,8 @@ Extra Resources
 ***
 > [Interacting with python](https://docs.python.org/3/tutorial/interpreter.html#interactive-mode)
 
+[Next Page](https://github.com/Pneha1234/Python_course/wiki/Some-Pro-Tips-To-Learn-Python)
+
 
 
 
