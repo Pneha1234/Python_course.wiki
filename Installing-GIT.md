@@ -1,0 +1,1 @@
+[Installing GIT](https://gist.github.com/derhuerst/1b15ff4652a867391f03)
