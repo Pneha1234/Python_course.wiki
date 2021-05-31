@@ -11,6 +11,7 @@ What we will cover:
 * [Interacting With Python](https://github.com/Pneha1234/Python_course/wiki/Interacting-With-Python)
 * [Some pro tips to learn python](https://github.com/Pneha1234/Python_course/wiki/Some-Pro-Tips-To-Learn-Python)
 * [Python Syntax and Comments](https://github.com/Pneha1234/Python_course/wiki/Python-Syntax-and-Comments) 
+* [Installing GIT](https://github.com/Pneha1234/Python_course/wiki/Installing-GIT)
 
 
 
