@@ -75,3 +75,5 @@ Contribute to Open Source
 > Contributing to an open-source Python project is a great way to create extremely valuable learning experiences. Let’s say you decide to submit a bug fix request: you submit a “pull request” for your fix to be patched into the code.
 
 > Next, the project managers will review your work, providing comments and suggestions. This will enable you to learn best practices for Python programming, as well as practice communicating with other developers.
+
+[Next Page](https://github.com/Pneha1234/Python_course/wiki/Python-Syntax-and-Comments)
