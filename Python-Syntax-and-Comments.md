@@ -130,3 +130,5 @@ a = 4
 A = "abc"
 #A will not overwrite a
 ```
+
+[Next Page](https://github.com/Pneha1234/Python_course/wiki/Python-Variables)
