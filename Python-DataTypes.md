@@ -1,5 +1,5 @@
 ## What we will cover
-* [Text Type]()
+* [Text Type](https://github.com/Pneha1234/Python_course/wiki/Python-Strings)
 * Numeric Types
 * Sequence Types
 * Mapping Type
