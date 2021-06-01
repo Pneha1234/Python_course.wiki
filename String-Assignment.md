@@ -26,11 +26,11 @@
 > Sample Input
 > `
 > this is a string  
-> `
+> ` <br/>
 > Sample Output
 > `
 > this-is-a-string
-> `
+> ` <br/>
 
 > Sample Code To begin
 > ```python
@@ -47,11 +47,11 @@
 > `
 > first_name
 > last_name 
-> `
+> `<br/>
 > Sample Output
 > `
 >  Hello first_name last_name! You just delved into python.
-> `
+> `<br/>
 > Sample Code To begin
 > ```python
 > first_string = "first_name"
