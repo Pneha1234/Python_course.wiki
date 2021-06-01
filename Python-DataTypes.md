@@ -22,7 +22,7 @@ Numeric Types
 Sequence Types
 ***
 > There are three numeric types in Python
-> * [list]()
+> * [list](https://github.com/Pneha1234/Python_course/wiki/Python-List)
 > * [tuple]()
 > * range
 
