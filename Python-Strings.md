@@ -143,7 +143,7 @@ An escape character is a backslash \ followed by the character we want to insert
 txt = "We are \"Python\" developers."
 ```
 
-[Assignment]()
+[Assignment](https://github.com/Pneha1234/Python_course/wiki/String-Assignment)
 
 
 
