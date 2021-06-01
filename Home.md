@@ -14,6 +14,7 @@ What we will cover:
 * [Python Syntax and Comments](https://github.com/Pneha1234/Python_course/wiki/Python-Syntax-and-Comments)
 * [Python Variables](https://github.com/Pneha1234/Python_course/wiki/Python-Variables) 
 * [Python DataTypes](https://github.com/Pneha1234/Python_course/wiki/Python-DataTypes)
+* [String Assignment](https://github.com/Pneha1234/Python_course/wiki/String-Assignment)
 
 
 
