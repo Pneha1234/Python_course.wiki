@@ -58,3 +58,5 @@ One Value to Multiple Variables
 > print(z)
 > ```
 
+[Next Page](https://github.com/Pneha1234/Python_course/wiki/Python-DataTypes)
+
